@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>اپلیکیشن هواشناسی</title>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>اپلیکیشن هواشناسی</h1>
+      </div>
+
+      <div class="inputs">
+        <input
+          type="text"
+          id="cityInput"
+          placeholder="نام شهر را به انگلیسی وارد کنید..."
+          aria-label="نام شهر"
+        />
+        <input type="submit" value="دریافت اطلاعات" onclick="GetWeather()" />
+      </div>
+
+      <div class="display">
+        <h2 id="errorOutPut"></h2>
+        <div id="desc">
+          <h2 id="cityoutput">شهر :</h2>
+          <p id="description">توضیحات :</p>
+          <p id="temp">دما :</p>
+          <p id="wind">سرعت باد :</p>
+        </div>
+      </div>
+    </div>
+
+    <script src="/main.js"></script>
+  </body>
+</html>
